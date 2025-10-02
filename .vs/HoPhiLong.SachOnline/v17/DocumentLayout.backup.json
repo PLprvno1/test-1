@@ -1,0 +1,497 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|e:\\file\\laptrinhweb\\hophilong.sachonline\\hophilong.sachonline\\hophilong.sachonline\\views\\hophilong_sachonline\\bookdetailpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\views\\hophilong_sachonline\\bookdetailpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|e:\\file\\laptrinhweb\\hophilong.sachonline\\hophilong.sachonline\\hophilong.sachonline\\views\\hophilong_sachonline\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\views\\hophilong_sachonline\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\NavPartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\NavPartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|e:\\file\\laptrinhweb\\hophilong.sachonline\\hophilong.sachonline\\hophilong.sachonline\\views\\hophilong_user\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\views\\hophilong_user\\dangnhap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|e:\\file\\laptrinhweb\\hophilong.sachonline\\hophilong.sachonline\\hophilong.sachonline\\views\\hophilong_sachonline\\footerpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\views\\hophilong_sachonline\\footerpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\hophilong.sachonline\\controllers\\hophilong_sachonlinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\controllers\\hophilong_sachonlinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|e:\\file\\laptrinhweb\\hophilong.sachonline\\hophilong.sachonline\\hophilong.sachonline\\controllers\\hophilong_usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\controllers\\hophilong_usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\Shared\\HoPhiLong.layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\Views\\Shared\\HoPhiLong.layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|e:\\file\\laptrinhweb\\hophilong.sachonline\\hophilong.sachonline\\hophilong.sachonline\\luottruycap.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\luottruycap.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|e:\\file\\laptrinhweb\\hophilong.sachonline\\hophilong.sachonline\\hophilong.sachonline\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\Shared\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\Views\\Shared\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\hophilong.sachonline\\views\\hophilong_mail\\sendmail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\views\\hophilong_mail\\sendmail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|e:\\file\\laptrinhweb\\hophilong.sachonline\\hophilong.sachonline\\hophilong.sachonline\\controllers\\hophilong_mailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\controllers\\hophilong_mailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\hophilong.sachonline\\models\\mail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\models\\mail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\hophilong.sachonline\\areas\\hpl_admin\\controllers\\nxbcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\areas\\hpl_admin\\controllers\\nxbcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\hophilong.sachonline\\areas\\hpl_admin\\views\\nxb\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\areas\\hpl_admin\\views\\nxb\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\hophilong.sachonline\\areas\\hpl_admin\\views\\nxb\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\areas\\hpl_admin\\views\\nxb\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\hophilong.sachonline\\areas\\hpl_admin\\views\\nxb\\themnxb.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\areas\\hpl_admin\\views\\nxb\\themnxb.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\hophilong.sachonline\\models\\hophilong_sachonline.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:hophilong.sachonline\\models\\hophilong_sachonline.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\App_Start\\BundleConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\App_Start\\BundleConfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Content\\bootstrap.rtl.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\Content\\bootstrap.rtl.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Content\\bootstrap.rtl.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\Content\\bootstrap.rtl.min.css.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Content\\Site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\Content\\Site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Scripts\\bootstrap.bundle.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\Scripts\\bootstrap.bundle.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Scripts\\bootstrap.bundle.js.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\Scripts\\bootstrap.bundle.js.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\Views\\_ViewStart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\SachBanNhieuPartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\SachBanNhieuPartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\SliderPartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{087B1DEF-B090-45F5-8DF1-ADA908F3B33D}|HoPhiLong.SachOnline\\HoPhiLong.SachOnline.csproj|solutionrelative:HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\SliderPartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HoPhiLong_SachOnline.edmx [Diagram1]",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Models\\HoPhiLong_SachOnline.edmx",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Models\\HoPhiLong_SachOnline.edmx",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Models\\HoPhiLong_SachOnline.edmx [Diagram1]",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Models\\HoPhiLong_SachOnline.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-09-23T12:34:01.361Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookDetailPartial.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\BookDetailPartial.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\BookDetailPartial.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\BookDetailPartial.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\BookDetailPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T13:56:41.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\Index.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\Index.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\Index.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\Index.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCwAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T13:29:46.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FooterPartial.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\FooterPartial.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\FooterPartial.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\FooterPartial.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\FooterPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T13:48:19.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NavPartial.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\NavPartial.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\NavPartial.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\NavPartial.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\NavPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:19:17.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DangNhap.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_User\\DangNhap.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Views\\HoPhiLong_User\\DangNhap.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_User\\DangNhap.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Views\\HoPhiLong_User\\DangNhap.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-30T13:27:44.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HoPhiLong_UserController.cs",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Controllers\\HoPhiLong_UserController.cs",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Controllers\\HoPhiLong_UserController.cs",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Controllers\\HoPhiLong_UserController.cs",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Controllers\\HoPhiLong_UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T13:27:16.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HoPhiLong.layout.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\Shared\\HoPhiLong.layout.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Views\\Shared\\HoPhiLong.layout.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\Shared\\HoPhiLong.layout.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Views\\Shared\\HoPhiLong.layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAEUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T06:08:26.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HoPhiLong_SachOnlineController.cs",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Controllers\\HoPhiLong_SachOnlineController.cs",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Controllers\\HoPhiLong_SachOnlineController.cs",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Controllers\\HoPhiLong_SachOnlineController.cs",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Controllers\\HoPhiLong_SachOnlineController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwDYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T12:43:43.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Global.asax.cs",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Global.asax.cs",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Global.asax.cs",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T13:34:18.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LuotTruyCap.txt",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\LuotTruyCap.txt",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\LuotTruyCap.txt",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\LuotTruyCap.txt",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\LuotTruyCap.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-09-30T13:25:39.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:09:41.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "NXBController.cs",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Controllers\\NXBController.cs",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Controllers\\NXBController.cs",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Controllers\\NXBController.cs",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Controllers\\NXBController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwEUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T13:30:39.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Views\\NXB\\Index.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Views\\NXB\\Index.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Views\\NXB\\Index.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Views\\NXB\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T13:35:51.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Views\\NXB\\Edit.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Views\\NXB\\Edit.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Views\\NXB\\Edit.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Views\\NXB\\Edit.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T13:39:11.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SendMail.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_Mail\\SendMail.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Views\\HoPhiLong_Mail\\SendMail.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_Mail\\SendMail.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Views\\HoPhiLong_Mail\\SendMail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T12:44:42.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HoPhiLong_MailController.cs",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Controllers\\HoPhiLong_MailController.cs",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Controllers\\HoPhiLong_MailController.cs",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Controllers\\HoPhiLong_MailController.cs",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Controllers\\HoPhiLong_MailController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wCEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T09:01:19.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Mail.cs",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Models\\Mail.cs",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Models\\Mail.cs",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Models\\Mail.cs",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Models\\Mail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T12:42:18.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ThemNXB.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Views\\NXB\\ThemNXB.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Views\\NXB\\ThemNXB.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Views\\NXB\\ThemNXB.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Areas\\HPL_Admin\\Views\\NXB\\ThemNXB.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T13:32:19.725Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\App_Start\\BundleConfig.cs",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T06:21:24.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "bootstrap.rtl.css.map",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Content\\bootstrap.rtl.css.map",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Content\\bootstrap.rtl.css.map",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Content\\bootstrap.rtl.css.map",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Content\\bootstrap.rtl.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-23T06:17:25.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "bootstrap.rtl.min.css.map",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Content\\bootstrap.rtl.min.css.map",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Content\\bootstrap.rtl.min.css.map",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Content\\bootstrap.rtl.min.css.map",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Content\\bootstrap.rtl.min.css.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-23T06:17:24.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Site.css",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Content\\Site.css",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Content\\Site.css",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Content\\Site.css",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Content\\Site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-23T06:17:22.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "bootstrap.bundle.js",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Scripts\\bootstrap.bundle.js",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Scripts\\bootstrap.bundle.js",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Scripts\\bootstrap.bundle.js",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Scripts\\bootstrap.bundle.js",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-23T06:12:03.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "bootstrap.bundle.js.map",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Scripts\\bootstrap.bundle.js.map",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Scripts\\bootstrap.bundle.js.map",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Scripts\\bootstrap.bundle.js.map",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Scripts\\bootstrap.bundle.js.map",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-23T06:11:57.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T06:01:25.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:09:40.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SachBanNhieuPartial.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\SachBanNhieuPartial.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\SachBanNhieuPartial.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\SachBanNhieuPartial.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\SachBanNhieuPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:06:06.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SliderPartial.cshtml",
+              "DocumentMoniker": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\SliderPartial.cshtml",
+              "RelativeDocumentMoniker": "HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\SliderPartial.cshtml",
+              "ToolTip": "E:\\file\\Laptrinhweb\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\SliderPartial.cshtml",
+              "RelativeToolTip": "HoPhiLong.SachOnline\\Views\\HoPhiLong_SachOnline\\SliderPartial.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvy0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-13T08:47:30.582Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

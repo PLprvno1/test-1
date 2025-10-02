@@ -1,0 +1,10 @@
+﻿
+@model IEnumerable<HoPhiLong.SachOnline.Models.NHAXUATBAN>
+<ul class="list-group">
+    <li class="list-group-item active" style="font-weight:bold; text-align:center">SÁCH THEO NHÀ XUẤT BẢN</li>
+    
+    @foreach (var cd in Model)
+    {
+        <a href="#" class="list-group-item">@cd.TenNXB</a>
+    }
+</ul>

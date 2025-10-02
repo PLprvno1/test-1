@@ -1,0 +1,64 @@
+﻿
+@{
+    ViewBag.Title = "DangNhap";
+    Layout = "~/Views/Shared/HoPhiLong.layout.cshtml";
+}
+
+<style type="text/css">
+    td {
+        height: 40px;
+    }
+</style>
+
+
+
+
+
+
+
+<table align="center">
+    @using (Html.BeginForm("DangNhap", "HoPhiLong_User", "POST"))
+    {
+        @Html.ValidationSummary(true)
+        <tr><h4 style="color:red; text-align:center;">@ViewData["ThongBao"]</h4></tr>
+        <tr>
+            <td colspan="2"><h2>Đăng nhập </h2></td>
+
+        </tr>
+        <tr>
+            <td>Tên đăng nhập: </td>
+            <td>
+                @Html.TextBox("userName")
+
+
+            </td>
+        </tr>
+
+
+        <tr>
+            <td>Mật khẩu: </td>
+            <td>
+                @Html.Password("password")
+
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+                @Html.CheckBox("remember") Nhớ thông tin đăng nhập
+            </td>
+
+        </tr>
+
+
+        <tr>
+            <td></td>
+            <td>
+
+                <input type="submit" value="Đăng nhập" />
+                <input type="reset" value="Xoá" />
+            </td>
+
+        </tr>
+    }
+</table>

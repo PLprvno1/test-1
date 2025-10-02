@@ -1,0 +1,50 @@
+﻿@model HoPhiLong.SachOnline.Models.NHAXUATBAN
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>ThemNXB</title>
+</head>
+<body>
+    <form name="ThemNXB" method="post" action="ThemNXB">
+        <table>
+            <tr>
+                <td> Tên nhà xuất bản : </td>
+                <td>
+                    <input type="text" name="tenNXB" />
+                </td>
+            </tr>
+
+            <tr>
+                <td> Địa chỉ nhà xuất bản : </td>
+                <td>
+                    <input type="text" name="dcNXB" />
+                </td>
+            </tr>
+
+            <tr>
+                <td> Điện thoại nhà xuất bản : </td>
+                <td>
+                    <input type="text" name="dtNXB" />
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td>
+                    <input type="submit" value="Thêm" />
+                    <input type="reset" value="Xóa" />
+                </td>
+            </tr>
+
+        </table>
+    </form>
+        @Html.ActionLink("Back to List", "Index")
+    </div>
+</body>
+</html>
